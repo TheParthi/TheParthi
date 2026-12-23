@@ -15,7 +15,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="Parthiban Gunasekaran — Full Stack Developer. Open to SDE roles." />
 
-<a href="https://www.linkedin.com/in/parthiban-gunasekaran-1159a5282"><img src="assets/btn-linkedin.svg" width="25%" alt="LinkedIn" /></a><a href="https://parthibanportfolio.netlify.app"><img src="assets/btn-portfolio.svg" width="25%" alt="Portfolio" /></a><a href="mailto:gunasekaranparthiban31@gmail.com"><img src="assets/btn-email.svg" width="25%" alt="Email me" /></a><a href="https://github.com/TheParthi?tab=repositories"><img src="assets/btn-github.svg" width="25%" alt="All repositories" /></a>
+<a href="https://www.linkedin.com/in/parthiban-gunasekaran-1159a5282"><img src="assets/btn-linkedin.svg" width="25%" alt="LinkedIn" /></a><a href="https://parthiban.pages.dev"><img src="assets/btn-portfolio.svg" width="25%" alt="Portfolio" /></a><a href="mailto:gunasekaranparthiban31@gmail.com"><img src="assets/btn-email.svg" width="25%" alt="Email me" /></a><a href="https://github.com/TheParthi?tab=repositories"><img src="assets/btn-github.svg" width="25%" alt="All repositories" /></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-01-dark.svg" /><img src="assets/h-01-light.svg" width="100%" alt="01 · About" /></picture>
 
